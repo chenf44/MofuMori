@@ -1,0 +1,11 @@
+.DS_Store
+._*
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.app/
+node_modules/
+preview/
+PipMimi\ Backup*/
