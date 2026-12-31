@@ -1,0 +1,4 @@
+#!/bin/bash
+set -eu
+root="$(cd -P "$(dirname "$0")/../.." && pwd)"
+exec /usr/bin/osascript -l JavaScript "$root/Contents/Resources/Desktop.js" "$root"
